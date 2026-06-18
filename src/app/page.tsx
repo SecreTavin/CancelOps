@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import SignaturePad from "@/src/components/SignaturePad";
+import SignaturePad from "@/components/SignaturePad";
 import { 
   FileWarning, 
   Send, 

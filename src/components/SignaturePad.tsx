@@ -29,7 +29,7 @@ export default function SignaturePad({ onSignatureChange }: SignaturePadProps) {
       <div className="border-2 border-dashed border-slate-700 rounded-xl bg-slate-800/50 overflow-hidden hover:border-blue-500/50 transition-colors relative group">
         <SignatureCanvas
           ref={sigCanvas}
-          penColor="#3b82f6" /* Azul Neon do Tailwind */
+          penColor="#3b82f6"
           canvasProps={{
             className: "w-full h-40 cursor-crosshair touch-none",
           }}
