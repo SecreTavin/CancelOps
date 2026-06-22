@@ -26,7 +26,7 @@ import {
   Cell 
 } from "recharts";
 
-// --- DICIONÁRIOS E TIPAGENS ---
+// --- DICIONÁRIOS / TIPAGENS ---
 const ROUTING_MAP: Record<string, { dept: string; email: string }> = {
   Financeiro: { dept: "Diretoria Financeira", email: process.env.NEXT_PUBLIC_EMAIL_FINANCEIRO || "email.financeiro" },
   Logistica: { dept: "Gestão de Frota", email: process.env.NEXT_PUBLIC_EMAIL_LOGISTICA || "email.logistica" },
